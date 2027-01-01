@@ -2,6 +2,10 @@
 
 A multi-page stationery store built with **React** and **React Router**. Browse products, filter and sort them, search as you type, manage a cart that survives page reloads, and check out with a validated form.
 
+## Live demo
+
+Visit the deployed storefront: [store-seven-ebon.vercel.app](https://store-seven-ebon.vercel.app/)
+
 ## Features
 
 - **Multi-page routing** with React Router: shop, product details, cart, checkout, order confirmation and a 404 page.
@@ -26,6 +30,8 @@ npm run dev
 ```
 
 Then open the URL shown in the terminal (usually http://localhost:5173).
+
+Run these commands from the `store/ecommerce-storefront` directory, where this README and `package.json` are located.
 
 | Command           | What it does                              |
 | ----------------- | ----------------------------------------- |
@@ -57,10 +63,10 @@ src/
 
 ## Deployment
 
-The app uses browser routing, so the host must send every path to `index.html`. Config for both common hosts is included:
+The app uses browser routing, so the host must send every path to `index.html`. The Vercel and Netlify configuration files are included in this project directory.
 
-- **Vercel**: `vercel.json` (import the repo, no other settings needed)
-- **Netlify**: `public/_redirects` (build command `npm run build`, publish directory `dist`)
+- **Vercel**: When importing the repository, set the project root (Root Directory) to `store/ecommerce-storefront`. Use `npm run build` as the build command and `dist` as the output directory. The included `vercel.json` handles client-side routes.
+- **Netlify**: Set the base directory to `store/ecommerce-storefront`, the build command to `npm run build`, and the publish directory to `dist`. The included `public/_redirects` handles client-side routes.
 
 ## Note
 
